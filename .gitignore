@@ -1,3 +1,7 @@
+# Notepad++ backups
+*.md.bak
+*.lua.bak
+
 # Compiled Lua sources
 luac.out
 
