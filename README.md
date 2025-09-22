@@ -9,7 +9,7 @@ I mostly checked these in [Try It Online](https://tio.run/#lua-luajit) and proto
 
 Rudimentary complex number support: many elementary functions such as trigonometry or general-purpose exp and log, aren't implemented. Only what was deemed to be useful in signal processing at the time was added.
 
-```luajit
+```lua
 cplx = require("path/to/libraries/cplx_05deg")
 
 z1 = cplx.new(2, 3)          -- z1 = 2 + 3i
@@ -65,7 +65,7 @@ If you're trying to use protoplug with custom tunings, it might be handy
 to paste the contents of an SCL file into your playground and let somebody else
 parse it for you. This library does exactly that!
 
-```luajit
+```lua
 scala = require("path/to/libraries/scala_05deg")
 
 scl_text = [[
